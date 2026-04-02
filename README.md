@@ -1,4 +1,5 @@
 # Claude Prompt Extraction README
+感谢 Anthropic 用一种没写进 roadmap 的方式，给开源社区补上了一堂顶级 Agent 工程实践公开课。Claude 没正式开源，但源码已经先出来做技术分享了。
 
 这个目录当前最适合先读的文档是 [claude_prompt_extraction.md](/Users/zhangxiaomin/workspace/claude源码分析/claude_prompt_extraction.md)。
 
